@@ -1,6 +1,6 @@
 ---
 title: "Failure Analysis — Toothed Shaft"
-short_title: "Failure Analysis — Toothed Shaft"
+short_title: "Toothed Shaft"
 description: "Fractographic analysis of a fractured toothed-end shaft: macroscopic inspection, stereomicroscopy and SEM, with a mixed intergranular–transgranular brittle fracture."
 authors:
   - name: Juan Camilo Oñoro Araujo

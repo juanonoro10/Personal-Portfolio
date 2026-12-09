@@ -23,7 +23,10 @@ project:
     - title: "Mechanical Analysis"
       children:
         - file: trabajo-independiente/FALLING_CHIMNEY.ipynb
-        - file: trabajo-independiente/failure-analysis-toothed-shaft.md
+        - title: "Failure Analysis"
+          children:
+            - file: trabajo-independiente/failure-analysis-toothed-shaft.md
+            - file: trabajo-independiente/ball-stud-hydraulic-cylinder.md
     - file: mechanical-drawing/mechanical-drawing.md
       children:
         - file: mechanical-drawing/valve-lower-body.md

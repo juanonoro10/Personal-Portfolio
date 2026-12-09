@@ -20,6 +20,8 @@ Proyectos del curso de Machine Learning, en coautoría con María Carolina Canti
 
 **Failure Analysis — Toothed Shaft.** Fractografía (estereomicroscopio y SEM) de un eje dentado con fractura frágil mixta intergranular–transgranular.
 
+**Failure Analysis — Ball Stud for Hydraulic Cylinder.** Análisis de falla de un ball stud del cilindro de dirección de un camión minero: fractura por fatiga, metalografía, perfil de dureza Vickers, hipótesis y recomendaciones.
+
 ## Mechanical Drawing
 
 Planos elaborados para el curso de Dibujo Mecánico con base en la norma ASME Y14.5: cuerpo de válvula con bridas inclinadas, polea, sistema de ductos HVAC, engranaje cónico, tolerancias geométricas (GD&T), chapa metálica y ensamble de una rueda.
