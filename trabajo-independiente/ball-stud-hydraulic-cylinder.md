@@ -3,8 +3,8 @@ title: "Ball Stud for Hydraulic Cylinder"
 short_title: "Ball Stud for Hydraulic Cylinder"
 description: "Failure analysis of a fractured ball stud from the steering cylinder of a heavy-duty mining truck: visual and stereomicroscope examination, sectioning, metallography, Vickers hardness profile, failure hypotheses and recommendations."
 authors:
-  - name: Juan David Díaz Fernández
   - name: Juan Camilo Oñoro Araujo
+  - name: Juan David Díaz Fernández
 ---
 
 *Final project of the Failure Analysis and Prevention course, Universidad del Norte. The component was supplied by a mining company; the company, the equipment identification and the location have been omitted, and all dates are given relative to the failure. The analysis follows a root cause analysis framework (BS EN 62740), keeping observation, interpretation and hypothesis separate.*
